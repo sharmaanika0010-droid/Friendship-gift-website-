@@ -1,0 +1,6 @@
+{
+  "name": "Friendship Memory Website",
+  "description": "An interactive, premium, glassmorphic friendship memory website designed as a digital gift with animated treasure chests, dynamic timeline, scrapbook, magical wishing sky, games, and procedural background chimes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
